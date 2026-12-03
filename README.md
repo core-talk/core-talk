@@ -6,8 +6,6 @@ Core Talk is a free speaking-practice app for students and aspirants. It gives y
 
 **Try it now: https://core-talk.github.io/core-talk/**
 
-![Core Talk screenshot](screenshot.png)
-
 ## How it works
 
 1. Choose the fields you want to practise.
@@ -48,7 +46,3 @@ Topics that are specific, interesting, and explainable in a minute are the best 
 ## Run it yourself
 
 Core Talk is a single file. Download `index.html` and open it in a modern browser (Chrome, Edge, Firefox, or Safari). Microphone access is needed for recording.
-
-## Follow along
-
-Daily topics and practice tips: **@YOUR-INSTAGRAM-HANDLE**
